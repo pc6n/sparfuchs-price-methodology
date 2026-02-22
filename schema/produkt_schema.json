@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sparfuchs24 Produkteintrag",
+  "description": "Schema für einen normalisierten Produktpreiseintrag im Sparfuchs24 Preisvergleich.",
+  "type": "object",
+  "required": [
+    "product_name",
+    "category",
+    "retailer",
+    "price_chf",
+    "unit_quantity",
+    "unit_type",
+    "price_per_unit",
+    "unit_reference"
+  ],
+  "properties": {
+    "product_name": {
+      "type": "string",
+      "description": "Vollständiger Produktname, wie vom Händler angegeben."
+    },
+    "product_family": {
+      "type": "string",
+      "description": "Übergeordnete Produktfamilie für den Vergleich (z. B. «Pouletbrust», «Vollmilch»)."
+    },
+    "category": {
+      "type": "string",
+      "description": "Produktkategorie (z. B. Fleisch, Milchprodukte, Getränke, Pasta)."
+    },
+    "brand": {
+      "type": ["string", "null"],
+      "description": "Markenname, falls vorhanden. Eigenmarken werden als solche gekennzeichnet."
+    },
+    "retailer": {
+      "type": "string",
+      "description": "Name des Detailhändlers (z. B. Coop, Migros, Denner, Lidl, Aldi).",
+      "enum": ["Coop", "Migros", "Denner", "Lidl", "Aldi", "Spar", "Ottos"]
+    },
+    "price_chf": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Aktueller Verkaufspreis in CHF (bei Aktion: der reduzierte Preis)."
+    },
+    "unit_quantity": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Menge des Produkts in der angegebenen Einheit."
+    },
+    "unit_type": {
+      "type": "string",
+      "description": "Einheit der Mengenangabe (z. B. g, kg, ml, l, Stück).",
+      "enum": ["g", "kg", "ml", "l", "Stück"]
+    },
+    "price_per_unit": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Normalisierter Preis pro Referenzeinheit in CHF."
+    },
+    "unit_reference": {
+      "type": "string",
+      "description": "Referenzeinheit für den normalisierten Preis (kg, l oder Stück).",
+      "enum": ["kg", "l", "Stück"]
+    },
+    "is_promo": {
+      "type": "boolean",
+      "description": "Gibt an, ob der aktuelle Preis ein Aktionspreis ist.",
+      "default": false
+    },
+    "promo_discount_pct": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Prozentualer Rabatt gegenüber dem Normalpreis (nur bei Aktionen)."
+    },
+    "original_price": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Regulärer Preis in CHF ohne Aktionsrabatt."
+    },
+    "is_suisse_garantie": {
+      "type": "boolean",
+      "description": "Gibt an, ob das Produkt das Label «Suisse Garantie» trägt.",
+      "default": false
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date",
+      "description": "Startdatum der Gültigkeit dieses Preiseintrags (ISO 8601)."
+    },
+    "valid_to": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Enddatum der Gültigkeit. Null bedeutet dauerhaft gültig."
+    }
+  },
+  "additionalProperties": false
+}

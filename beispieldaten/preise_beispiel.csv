@@ -1,0 +1,21 @@
+produktname,haendler,kategorie,preis_chf,menge,einheit,preis_pro_einheit,referenzeinheit,ist_aktion,suisse_garantie
+Pouletbrust,Coop,Fleisch,8.30,370,g,22.43,kg,false,true
+Pouletbrust,Migros,Fleisch,8.60,400,g,21.50,kg,false,true
+Pouletbrust,Lidl,Fleisch,5.99,300,g,19.97,kg,false,false
+Hackfleisch gemischt,Coop,Fleisch,5.80,500,g,11.60,kg,false,true
+Hackfleisch gemischt,Denner,Fleisch,4.95,400,g,12.38,kg,false,false
+Hackfleisch gemischt,Aldi,Fleisch,4.49,400,g,11.23,kg,true,false
+Vollmilch 3.5%,Migros,Milchprodukte,1.60,1000,ml,1.60,l,false,true
+Vollmilch 3.5%,Coop,Milchprodukte,1.65,1000,ml,1.65,l,false,true
+Vollmilch 3.5%,Lidl,Milchprodukte,1.35,1000,ml,1.35,l,false,false
+Penne Rigate,Coop,Pasta,1.45,500,g,2.90,kg,false,false
+Penne Rigate,Migros,Pasta,1.50,500,g,3.00,kg,false,false
+Penne Rigate,Denner,Pasta,1.25,500,g,2.50,kg,true,false
+Spaghetti Nr. 5,Coop,Pasta,1.35,500,g,2.70,kg,false,false
+Spaghetti Nr. 5,Aldi,Pasta,0.95,500,g,1.90,kg,false,false
+Coca-Cola,Coop,Getränke,2.70,1500,ml,1.80,l,false,false
+Coca-Cola,Migros,Getränke,2.60,1500,ml,1.73,l,false,false
+Coca-Cola,Denner,Getränke,1.95,1000,ml,1.95,l,true,false
+Rivella Rot,Coop,Getränke,1.70,1000,ml,1.70,l,false,false
+Rivella Rot,Migros,Getränke,1.70,1000,ml,1.70,l,false,false
+Rivella Rot,Lidl,Getränke,1.50,1000,ml,1.50,l,true,false
